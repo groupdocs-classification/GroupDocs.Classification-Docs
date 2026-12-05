@@ -10,7 +10,7 @@ hideChildren: False
 ---
 ### Log taxonomy classes
 
-The list of taxanomy classes can be get like the following code snippet: 
+The list of taxonomy classes can be get like the following code snippet: 
 
 ```csharp
 Console.WriteLine(String.Join(" ", TaxonomyClasses.Iab2Classes));
